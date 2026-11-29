@@ -1,0 +1,9 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:auto}
+body{background:var(--cream);color:var(--cocoa);font-family:Inter,sans-serif}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.marquee{animation:marquee 30s linear infinite}
+@keyframes float{50%{transform:translateY(-12px) rotate(4deg)}}
+.float{animation:float 6s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.marquee,.float{animation:none}}
